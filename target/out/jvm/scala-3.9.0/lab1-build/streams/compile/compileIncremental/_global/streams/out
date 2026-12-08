@@ -1,0 +1,5 @@
+[debug] [lab1-build] [zinc] IncrementalCompile -----------
+[debug] [lab1-build] IncrementalCompile.incrementalCompile
+[debug] [lab1-build] [inv] Initial changes
+[debug] [inv]   full compilation
+[debug] wrote ${OUT}/jvm/scala-3.9.0/lab1-build/classes

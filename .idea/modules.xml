@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/lab1/transfer-manager.iml" filepath="$PROJECT_DIR$/.idea/modules/lab1/transfer-manager.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/lab1/transfer-manager.main.iml" filepath="$PROJECT_DIR$/.idea/modules/lab1/transfer-manager.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/lab1/transfer-manager.test.iml" filepath="$PROJECT_DIR$/.idea/modules/lab1/transfer-manager.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/lab1/transfer-manager.transfer-manager-build.iml" filepath="$PROJECT_DIR$/.idea/modules/lab1/transfer-manager.transfer-manager-build.iml" />
+    </modules>
+  </component>
+</project>

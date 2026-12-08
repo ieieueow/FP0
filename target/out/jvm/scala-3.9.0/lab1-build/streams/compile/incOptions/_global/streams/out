@@ -1,0 +1,5 @@
+[debug] Created transactional ClassFileManager with tempDir = C:\Users\kiril\IdeaProjects\lab1\target\out\jvm\scala-3.9.0\lab1-build\classes.bak
+[debug] About to delete class files:
+[debug] We backup class files:
+[debug] Created transactional ClassFileManager with tempDir = C:\Users\kiril\IdeaProjects\lab1\target\out\jvm\scala-3.9.0\lab1-build\classes.bak
+[debug] Removing the temporary directory used for backing up class files: C:\Users\kiril\IdeaProjects\lab1\target\out\jvm\scala-3.9.0\lab1-build\classes.bak
